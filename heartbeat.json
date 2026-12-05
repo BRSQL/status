@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-05T12:18:37-03:00",
+  "interval_s": 30,
+  "targets": {
+    "api": "ok",
+    "marketplace": "ok",
+    "painel": "ok",
+    "site": "ok"
+  },
+  "sefaz": {
+    "fiscal": "portal ilegível"
+  }
+}
