@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:08:05-03:00",
+  "updated_at": "2026-12-29T20:24:03-03:00",
   "components": [
     {
       "id": "painel",
@@ -29,17 +29,43 @@
     {
       "id": "marketplace",
       "name": "Pedidos online e delivery (pedidos.yvera.app.br)",
-      "status": "operational",
+      "status": "outage",
       "note": ""
     },
     {
       "id": "site",
       "name": "Site e assinatura (yvera.app.br)",
-      "status": "operational",
+      "status": "outage",
       "note": ""
     }
   ],
   "incidents": [
+    {
+      "date": "2026-12-29T20:24:03-03:00",
+      "title": "Indisponibilidade — Site e assinatura (yvera.app.br)",
+      "status": "outage",
+      "auto": true,
+      "component": "site",
+      "updates": [
+        {
+          "time": "2026-12-29T20:24:03-03:00",
+          "text": "A sonda externa não alcançou o serviço em verificações seguidas. Investigando."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29T20:24:03-03:00",
+      "title": "Indisponibilidade — Pedidos online e delivery (pedidos.yvera.app.br)",
+      "status": "outage",
+      "auto": true,
+      "component": "marketplace",
+      "updates": [
+        {
+          "time": "2026-12-29T20:24:03-03:00",
+          "text": "A sonda externa não alcançou o serviço em verificações seguidas. Investigando."
+        }
+      ]
+    },
     {
       "date": "2026-12-29T20:05:43-03:00",
       "title": "Indisponibilidade — API e sincronização do aplicativo (maquininha/tablet)",
@@ -359,42 +385,6 @@
         },
         {
           "time": "2026-12-11T09:21:12-03:00",
-          "text": "A sonda externa não alcançou o serviço em verificações seguidas. Investigando."
-        }
-      ],
-      "resolved": true
-    },
-    {
-      "date": "2026-12-10T21:38:08-03:00",
-      "title": "Indisponibilidade — API e sincronização do aplicativo (maquininha/tablet)",
-      "status": "operational",
-      "auto": true,
-      "component": "api",
-      "updates": [
-        {
-          "time": "2026-12-10T21:39:38-03:00",
-          "text": "Normalizado — a sonda externa voltou a alcançar o serviço em verificações seguidas."
-        },
-        {
-          "time": "2026-12-10T21:38:08-03:00",
-          "text": "A sonda externa não alcançou o serviço em verificações seguidas. Investigando."
-        }
-      ],
-      "resolved": true
-    },
-    {
-      "date": "2026-12-10T21:31:30-03:00",
-      "title": "Indisponibilidade — Site e assinatura (yvera.app.br)",
-      "status": "operational",
-      "auto": true,
-      "component": "site",
-      "updates": [
-        {
-          "time": "2026-12-10T21:32:46-03:00",
-          "text": "Normalizado — a sonda externa voltou a alcançar o serviço em verificações seguidas."
-        },
-        {
-          "time": "2026-12-10T21:31:30-03:00",
           "text": "A sonda externa não alcançou o serviço em verificações seguidas. Investigando."
         }
       ],
